@@ -1,7 +1,9 @@
 # Masters Thesis R-codes
-# FDI vs Corruption Perception: Panel Data Analysis in R  This repository contains R code for conducting panel data analysis for my thesis, including descriptive statistics, correlation analysis, and econometric modeling using pooled OLS, random effects, and fixed effects.
+# Thesis Analysis: Does Corruption Deters FDI inflow in Low-Income Countries in Africa?
+# This repository contains R code for analyzing panel data on **FDI, GDP, Inflation, Exchange Rates, Corruption, Political Stability, and Trade** using descriptive statistics, visualizations, and panel regression models (Pooled OLS, Random Effects, Fixed Effects). Specification tests (Hausman, LM, Chow) are also included.
 
-getwd()
+## Preliminaries
+getwd() 
 
 # Load necessary packages
 library(dplyr)
